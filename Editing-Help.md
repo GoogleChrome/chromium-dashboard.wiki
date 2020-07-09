@@ -1,6 +1,6 @@
 Intro
 
-# Feature
+# Feature {: #feature-title }
 
 Write a brief title for the feature entry
 
