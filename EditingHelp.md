@@ -2,17 +2,18 @@ This page provides detailed help and examples of how to fill in individual field
 
 ## Feature name
 
-Each feature should have a unique name that is written as a noun phrase.  
-Capitalize only the first letter and the beginnings of proper nouns.
-Please avoid using verbs such as "add", "enhance", "deprecate", or "delete".
-Instead, simply name the feature itself and use the feature type and stage fields to
-indicate the intent of change.
+Each feature should have a unique name that is written as a noun phrase.
 
-The feature name field should not include any markup or markdown.
+* Capitalize only the first letter and the beginnings of proper nouns.
+* Avoid using verbs such as "add", "enhance", "deprecate", or "delete". Instead, simply name the feature itself and use the feature type and stage fields to indicate the intent of change.
+* Do not include markup or markdown.
+* Write keywords and identifiers as they would appear to a web developer, not as they are in source code. For example, a method implemented as NewInterface#dostuff would be written as in JavaScript: NewInterface.doStuff().
 
 ## Feature name example
 
-     Conversion Measurement API
+* Conversion Measurement API
+* CSS Flexbox: New intrinsic size algorithm
+* Permissions-Policy header
 
 ## Summary
 
