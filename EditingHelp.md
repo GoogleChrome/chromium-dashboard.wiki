@@ -17,11 +17,10 @@ Each feature should have a unique name that is written as a noun phrase.
 
 ## Summary
 
-Provide a one sentence description followed by one or
-two lines explaining how this feature helps web 
-developers.
+Provide a one sentence description followed by one or two lines explaining how this feature helps web developers.
 
-The summary field should not include any markup or markdown.
+* Do not use markup or markdown.
+* Do not use hard or soft returns.
 
 ## Summary example
 
@@ -35,20 +34,11 @@ The motivation field should not include any markup or markdown.
 
 ## Motivation example
 
-    Cache attacks can lead to the following leaks:
-
-    Detect if a user has visited a specific site: If the cached
-    resource is specific to a particular site or to a particular 
-    cohort of sites, an adversary can detect user’s browsing history
-    by checking if the cache has that resource.
-
-    Cross-site search attack: There exist cross site search attack
-    proofs-of-concept which exploit the fact that some popular sites
-    load a specific image when a search result is empty. By opening
-    a tab and performing a search and then checking for that image
-    in the cache, an adversary can detect if an arbitrary string is
-    in the user’s search results.  
-
+>Cache attacks can lead to the following leaks:
+>
+>Detect if a user has visited a specific site: If the cached resource is specific to a particular site or to a particular cohort of sites, an adversary can detect user’s browsing history by checking if the cache has that resource.
+>
+>Cross-site search attack: There exist cross site search attack proofs-of-concept which exploit the fact that some popular sites load a specific image when a search result is empty. By opening a tab and performing a search and then checking for that image in the cache, an adversary can detect if an arbitrary string is in the user’s search results.  
 
 # Interoperability and compatibility risks
 
