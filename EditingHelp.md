@@ -30,7 +30,7 @@ Provide a one sentence description followed by one or two lines explaining how t
 
 Provide a short explanation of the motivation for this feature.
 
-The motivation field should not include any markup or markdown.
+* Do not use markup or markdown.
 
 ## Motivation example
 
@@ -44,20 +44,12 @@ The motivation field should not include any markup or markdown.
 
 Please describe the degree of [interoperability risk](https://sites.google.com/a/chromium.org/dev/blink?pli=1#TOC-Policy-for-shipping-and-removing-web-platform-API-features). 
 
-For a new feature, the main risk is
-that it fails to become an interoperable part of the web platform
-if other browsers do not implement it. 
+* For a new feature, the main risk is that it fails to become an interoperable part of the web platform if other browsers do not implement it. 
 
-For a removal, please review our 
-[principles of web compatibility](https://docs.google.com/document/d/1RC-pBBvsazYfCNNUSkPqAVpSpNJ96U8trhNkfV0v9fk/edit).
+* For a removal, please review our [principles of web compatibility](https://docs.google.com/document/d/1RC-pBBvsazYfCNNUSkPqAVpSpNJ96U8trhNkfV0v9fk/edit).
 
-Please include citation links below where possible. Examples include 
-resolutions from relevant standards bodies (e.g. W3C working group), 
-tracking bugs, or links to online conversations. 
+* Please include citation links where possible. Examples include resolutions from relevant standards bodies (e.g. W3C working group), tracking bugs, or links to online conversations. 
 
 # Interoperability and compatibility risks example
 
-     WebCrypto API was specified to allow the addition of new (normalized)
-     crypto algorithms. When an algorithm is not yet supported by a browser,
-     an exception of unrecognized algorithms would be thrown after invoking
-     related APIs.
+>WebCrypto API was specified to allow the addition of new (normalized) crypto algorithms. When an algorithm is not yet supported by a browser, an exception of unrecognized algorithms would be thrown after invoking related APIs.
