@@ -21,7 +21,7 @@ Provide a one sentence description followed by one or two lines explaining how t
 
 * Do not use markup or markdown.
 * Do not use hard or soft returns.
-* Avoid phrases such as "a new feature". Every feature on the site was new when it was created.
+* Avoid phrases such as "a new feature". Every feature on the site was new when it was created. You don't need to repeat that information.
 
 ## Summary example
 
