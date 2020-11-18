@@ -1,5 +1,11 @@
 This page provides detailed help and examples of how to fill in individual fields of feature entries.
 
+## General guidance
+
+* Look for ways to simplify your language. You have a limited amount of space. Reducing wordiness in a single idea will give you more space or ideas. Say 'implementing' instead of 'working to implement'. Say 'many' instead of 'an enormous number'. 
+
+* Be specific. If you're adding a method or property, call it a method or property, not an API. 
+
 ## Feature name
 
 Each feature should have a unique name that is written as a noun phrase.
