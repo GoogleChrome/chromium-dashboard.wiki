@@ -31,6 +31,7 @@ Provide a one sentence description followed by one or two lines explaining how t
 * Do not use hard or soft returns.
 * Avoid phrases such as "a new feature". Every feature on the site was new when it was created. You don't need to repeat that information.
 * The first line should be a sentence fragment beginning with a verb. (See below.) This is the rare exception to the requirement to always use complete sentences.
+* "Conformance with spec" is not adequate. Most if not all features are in conformance to spec.
 
 ## Summary example
 
