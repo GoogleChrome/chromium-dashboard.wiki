@@ -1,1 +1,3 @@
 Welcome to the chromium-dashboard wiki!
+
+Please choose a help page from the list at the right.
