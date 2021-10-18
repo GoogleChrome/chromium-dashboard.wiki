@@ -15,7 +15,7 @@ Each feature should have a unique name that is written as a noun phrase.
 * Do not include markup or markdown.
 * Write keywords and identifiers as they would appear to a web developer, not as they are in source code. For example, a method implemented as NewInterface#dostuff would be written as in JavaScript: NewInterface.doStuff().
 
-## Feature name example
+## Example
 
 * Conversion Measurement API
 * CSS Flexbox: New intrinsic size algorithm
@@ -33,7 +33,7 @@ Provide a one sentence description followed by one or two lines explaining how t
 * The first line should be a sentence fragment beginning with a verb. (See below.) This is the rare exception to the requirement to always use complete sentences.
 * "Conformance with spec" is not adequate. Most if not all features are in conformance to spec.
 
-## Summary example
+## Example
 
 >Splits the HTTP cache using the top frame origin (and possibly subframe origin) to prevent documents from one origin from knowing whether a resource from another origin was cached. The HTTP cache is currently one per profile, with a single namespace for all resources and subresources regardless of origin or renderer process. Splitting the cache on top frame origins helps the browser deflect side-channel attacks where one site can detect resources in another site’s cache.
 
@@ -43,24 +43,10 @@ Provide a short explanation of the motivation for this feature.
 
 * Do not use markup or markdown.
 
-## Motivation example
+## Example
 
 >Cache attacks can lead to the following leaks:
 >
 >Detect if a user has visited a specific site: If the cached resource is specific to a particular site or to a particular cohort of sites, an adversary can detect user’s browsing history by checking if the cache has that resource.
 >
 >Cross-site search attack: There exist cross site search attack proofs-of-concept which exploit the fact that some popular sites load a specific image when a search result is empty. By opening a tab and performing a search and then checking for that image in the cache, an adversary can detect if an arbitrary string is in the user’s search results.  
-
-# Interoperability and compatibility risks
-
-Please describe the degree of [interoperability risk](https://sites.google.com/a/chromium.org/dev/blink?pli=1#TOC-Policy-for-shipping-and-removing-web-platform-API-features). 
-
-* For a new feature, the main risk is that it fails to become an interoperable part of the web platform if other browsers do not implement it. 
-
-* For a removal, please review our [principles of web compatibility](https://docs.google.com/document/d/1RC-pBBvsazYfCNNUSkPqAVpSpNJ96U8trhNkfV0v9fk/edit).
-
-* Please include citation links where possible. Examples include resolutions from relevant standards bodies (e.g. W3C working group), tracking bugs, or links to online conversations. 
-
-# Interoperability and compatibility risks example
-
->WebCrypto API was specified to allow the addition of new (normalized) crypto algorithms. When an algorithm is not yet supported by a browser, an exception of unrecognized algorithms would be thrown after invoking related APIs.
