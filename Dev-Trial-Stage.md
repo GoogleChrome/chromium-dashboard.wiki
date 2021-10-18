@@ -19,6 +19,6 @@ Please describe the degree of [interoperability risk](https://sites.google.com/a
 
 >WebCrypto API was specified to allow the addition of new (normalized) crypto algorithms. When an algorithm is not yet supported by a browser, an exception of unrecognized algorithms would be thrown after invoking related APIs.
 
-## Debuggability
+# Debuggability
 
 Please describe the DevTools debugging support for your feature. See the [DevTools support checklist](https://goo.gle/devtools-checklist) for guidance.
