@@ -23,7 +23,7 @@ Each feature should have a unique name that is written as a noun phrase.
 
 ## Summary
 
-Provide a one sentence description followed by one or two lines explaining how this feature helps web developers.
+Provide a one sentence description followed by one or two lines explaining how this feature works and how it helps web developers.
 
 **Note:** This text communicates with more than just the rest of Chromium development. It's the part most visible to external readers and is used as the basis for the text in the [beta release posts](https://blog.chromium.org/search/label/beta).
 
