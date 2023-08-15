@@ -66,10 +66,15 @@ Users may request an API Owner review if they are listed as a feature owner or f
 Steps:
 1. Expand the appropriate stage section.
 1. Click the gate chip for "API Owners".  This opens a gate column on the right side of the page.
+![image](https://github.com/GoogleChrome/chromium-dashboard/assets/17365/ef3a54eb-95c9-4f1f-84db-75d7e2818be2)
+
 1. Read the survey questions section, but typically most discussion will happen on blink-dev rather than on comments in ChromeStatus.
 1. Click the "Draft Intent to Ship email" button near the top of the gate column.
+![image](https://github.com/GoogleChrome/chromium-dashboard/assets/17365/a4b92ae2-dfe7-4522-8a0e-67e1b4432f0f)
+
 1. At this point, you may see a dialog box that lists missing form fields or prerequisite cross-functional reviews.  If that happens, click the links listed next to each missing field to navigate to the editing form for that field and fill it in.  If some listed fields or reviews are really not relevant to your feature, you may proceed without them, however the API Owners may ask you to go back to fill them in if they feel the information is needed.
 1. A new tab will open with a preview of the email message that you need to send to blink-dev.
+![image](https://github.com/GoogleChrome/chromium-dashboard/assets/17365/d2249da5-c119-4584-8d86-2fcb14b93f87)
 
 1. Copy and paste the To-line, Subject-line, and body into a new message in your email client.  A copy button is provided to make it easier to copy the body.  You may edit the message body before sending it, but do not change the subject line, general format of the message, or the section with the link to your feature entry.  
 Optionally, you may paste the intent message body into a document and share it with your team before sending the intent.  If you do that, please make any suggested changes in the fields of your feature entry and then regenerate the intent email.
