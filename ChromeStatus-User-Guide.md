@@ -1,4 +1,4 @@
-Welcome to the chromium-dashboard wiki!
+Welcome to the chromestatus.com user guide wiki!
 
 Please choose a help page from the list below.
 
