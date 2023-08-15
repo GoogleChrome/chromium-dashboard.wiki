@@ -7,6 +7,8 @@ Users may create a feature entry if they have an @chromium.org or @google.com ac
 Steps:
 1. Visit [chromestatus.com](http://chromestatus.com/) and sign in.
 1. Click the "Create feature" button.
+![image](https://github.com/GoogleChrome/chromium-dashboard/assets/17365/40c6cb62-dbd5-407e-837c-cdb58032c42e)
+
 1. Fill in the feature creation form:
    * Be sure to follow the on-screen instructions for each form field.  Use the "+" icon to see more detailed field-level help and examples.
    * Choose the feature type that matches the type of feature work that you will be doing (the feature type can not be changed after the feature is created).  See the [launching-features](https://www.chromium.org/blink/launching-features/) guide for details.
@@ -23,11 +25,14 @@ Users may edit fields if they are listed as a feature owner or feature editor on
 Steps:
 1. Expand the appropriate stage section.
 1. Click the "Edit fields" button.
+![image](https://github.com/GoogleChrome/chromium-dashboard/assets/17365/f692782b-1ce2-4a9b-9904-54d17d0dac91)
+
 1. Edit the field values.   Be sure to follow on-screen instructions for each form field.
 1. Submit the form.
 
 Alternatively, the "Edit all fields" button may be more convenient when editing several fields in different stages, or when you know the name of the field you wish to edit but not the stage that contains it.
-	
+![image](https://github.com/GoogleChrome/chromium-dashboard/assets/17365/73d04eae-c1cd-455e-825d-b4a9e31cbe4c)
+
 
 After you have submitted your changes, email notifications of the changes are sent out to the reviewers and an entry is added to the comments and activity log for that feature.
 
@@ -40,8 +45,14 @@ Users may request a review if they are listed as a feature owner or feature edit
 Steps:
 1. Expand the appropriate stage section.
 1. Click the gate chip for a review team, e.g., "Debuggability".  This opens a gate column on the right side of the page.
+![image](https://github.com/GoogleChrome/chromium-dashboard/assets/17365/d0dc76f1-70b5-4fd9-a8cc-4b46941dc3f5)
+
 1. Read the survey questions and respond to them by posting a comment.
+![image](https://github.com/GoogleChrome/chromium-dashboard/assets/17365/6b195702-ff05-4154-a3a2-3f9386e3776c)
+
 1. Click the "Request review" button near the top of the gate column.
+![image](https://github.com/GoogleChrome/chromium-dashboard/assets/17365/c8fceaf8-65b2-4887-b5b8-eb8dd3e25ddc)
+
 
 
 After you have clicked "Request review", an email notification is sent to reviewers to let them know that they should review your feature entry.  Also, the "Request review" button will be replaced with status information showing when the review was requested.  Reviewers are expected to give some initial response within a specific number of days, however the total time needed to resolve the review depends on the specific details of the feature and how quickly feature owners respond to reviewer questions.
