@@ -1,3 +1,4 @@
+* [User Guide Home](https://github.com/GoogleChrome/chromium-dashboard/wiki/Home)
 * [Concepts](https://github.com/GoogleChrome/chromium-dashboard/wiki/Concepts)
 * [Overview of Review Gates](https://github.com/GoogleChrome/chromium-dashboard/wiki/Overview-of-Review-Gates)
 * [Feature Owner Tasks](https://github.com/GoogleChrome/chromium-dashboard/wiki/Feature-Owner-Tasks)
