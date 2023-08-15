@@ -2,7 +2,7 @@
 * [Overview of Review Gates](https://github.com/GoogleChrome/chromium-dashboard/wiki/Overview-of-Review-Gates)
 * [Feature Owner Tasks](https://github.com/GoogleChrome/chromium-dashboard/wiki/Feature-Owner-Tasks)
 * [Reviewer Tasks](https://github.com/GoogleChrome/chromium-dashboard/wiki/ReviewerTasks)
-* [Searching for Feature Entries](https://github.com/GoogleChrome/chromium-dashboard/wiki/Searching-for-Review-Entries)
+* [Searching for Feature Entries](https://github.com/GoogleChrome/chromium-dashboard/wiki/Searching-for-Feature-Entries)
 
 * [Editing Overview](https://github.com/GoogleChrome/chromium-dashboard/wiki/EditingHelp)
     * [Dev Trial Stage](https://github.com/GoogleChrome/chromium-dashboard/wiki/Dev-Trial-Stage)
