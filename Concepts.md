@@ -9,7 +9,9 @@ A few of the stages have review gates that must be approved before the stage is 
 
 | State | Description |
 | :--- | :--- |
-| No&nbsp;review&nbsp;activity&nbsp;yet | The reviewers have been notified that a review has been requested, but they have not responded yet. |
+| No&nbsp;review&nbsp;activity&nbsp;yet 
+![image](https://github.com/GoogleChrome/chromium-dashboard/assets/17365/9915e05b-8325-452b-ad3d-1d6de550be91)
+| The reviewers have been notified that a review has been requested, but they have not responded yet. |
 | Review started | The reviewers have looked at the review request but are not ready to give a detailed response yet.  They may use comments to ask clarifying questions. |
 | Needs work | The reviewers have found some aspect of the feature entry that needs to be improved before approval can be granted.  They should use comments to provide details to the feature owners, and the feature owners should respond via comments to answer questions or indicate that improvements have been made to the feature entry. |
 | Internal review | The reviewers have indicated that this review should go through a Google-internal review process as consultation with other teams outside the Web Platform team may be needed.  They should reach out to the feature owners with instructions.  Once that internal process is done, the review could be set to "Approved". |
