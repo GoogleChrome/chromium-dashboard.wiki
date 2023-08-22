@@ -16,12 +16,6 @@ It is recommended to involve security at the design stage or even earlier to dis
 
 Both experiment and ship require security review. However, if there aren’t security impacting changes between experiment and ship, the same approval can be reused for shipping.
 
-## Debuggability
-
-Debugging support through Chrome DevTools is one of the most effective ways to help developers learn about, accept, and adopt a new Web Platform feature. It is therefore in the interest of developers, the Web Platform feature team, and the Chrome DevTools team that the rollout of new Web Platform features is accompanied or followed by adequate tooling support.
-
-It is recommended to enable debuggability during the experimental stage.
-
 ## Enterprise
 
 Enterprise review is focused on ensuring that breaking changes are done in an "[enterprise-friendly](https://www.chromium.org/developers/enterprise-changes/)" way.
@@ -39,6 +33,12 @@ We also must communicate these kinds of changes to enterprise admins. Chromestat
 2. Ensure that the summary, with enterprise policy, is accurate and complete at least 3 milestones before the change is promoted to stable. This gives admins time to plan for upcoming changes and to schedule any needed work for their web apps.
 Testing
 Testing ensures test coverage through unit tests, web platform tests (WPT), and other tests are all completed when requesting review. These are good practices for a sustainable development and for landing features in stable safely. This is a required gate to ship a feature to production.
+
+## Debuggability
+
+Debugging support through Chrome DevTools is one of the most effective ways to help developers learn about, accept, and adopt a new Web Platform feature. It is therefore in the interest of developers, the Web Platform feature team, and the Chrome DevTools team that the rollout of new Web Platform features is accompanied or followed by adequate tooling support.
+
+It is recommended to enable debuggability during the experimental stage.
 
 ## API Owners
 
