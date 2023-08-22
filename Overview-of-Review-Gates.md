@@ -40,6 +40,10 @@ Debugging support through Chrome DevTools is one of the most effective ways to h
 
 It is recommended to enable debuggability during the experimental stage.
 
+## Testing
+
+Testing ensures test coverage through unit tests, web platform tests (WPT), and other tests are all completed when requesting review. These are good practices for a sustainable development and for landing features in stable safely. This is a required gate to ship a feature to production.
+
 ## API Owners
 
 API owners do a final validation of an experiment or ship intents to ensure features aren’t conflicting with Blink’s values.  API owners check if other gates in chromestatus were approved before they could LGTM the feature. Apart from gates, API owners review ergonomic, ​​interoperability and compatibility, and activation to ship a feature. However for experiments, debuggability, experiment duration, and partners are important discussion topics to receive final LGTM.
