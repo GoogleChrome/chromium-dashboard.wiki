@@ -40,6 +40,8 @@ Debugging support through Chrome DevTools is one of the most effective ways to h
 
 It is recommended to enable debuggability during the experimental stage.
 
+When in doubt, please check out https://goo.gle/devtools-checklist for details.
+
 ## Testing
 
 Testing ensures test coverage through unit tests, web platform tests (WPT), and other tests are all completed when requesting review. These are good practices for a sustainable development and for landing features in stable safely. This is a required gate to ship a feature to production.
