@@ -11,3 +11,5 @@ Please choose a help page from the list below.
 * [Editing Overview](https://github.com/GoogleChrome/chromium-dashboard/wiki/EditingHelp)
     * [Dev Trial Stage](https://github.com/GoogleChrome/chromium-dashboard/wiki/Dev-Trial-Stage)
 * [FAQ](https://github.com/GoogleChrome/chromium-dashboard/wiki/FAQ)
+
+For administrative requests, please [file an issue](https://github.com/GoogleChrome/chromium-dashboard/issues/new/choose) or email webstatus-request@google.com.
