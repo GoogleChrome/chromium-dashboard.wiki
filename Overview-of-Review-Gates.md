@@ -46,6 +46,16 @@ When in doubt, please check out https://goo.gle/devtools-checklist for details.
 
 Testing ensures test coverage through unit tests, web platform tests (WPT), and other tests are all completed when requesting review. These are good practices for a sustainable development and for landing features in stable safely. This is a required gate to ship a feature to production.
 
+## Adoption
+
+Successful adoption of a feature depends on high quality launch announcements, release notes, MDN documentation, and other assets for web developers, IT admins, and other users of the newly launched feature.  The Adoption gate creates a moment of coordination between feature owners and the teams that produce these forms of content.  In particular, to earn approval on the Adoption gate, feature owners must kick off issues for MDN (human-focused documentation) and MWG (agent-focuse documentation).  The Adoption gate offers self-certification for cases where the feature owner can check off all the items on the Adoption checklist.
+
+
+## Data Quality
+
+The Data Quality gate serves as a final check on the feature entry content before the API Owners review is requested.  It should be initiated before generating an "Intent" email that requests the API Owners to review the feature entry.  The Data Quality gate focuses on a checklist of expectations for specific fields.  For example, have required fields been filled in?  And, are the feature name and summary written in a style that is appropriate for inclusion in release notes?
+
+
 ## API Owners
 
 API owners do a final validation of an experiment or ship intents to ensure features aren’t conflicting with Blink’s values.  API owners check if other gates in chromestatus were approved before they could LGTM the feature. Apart from gates, API owners review ergonomic, ​​interoperability and compatibility, and activation to ship a feature. However for experiments, debuggability, experiment duration, and partners are important discussion topics to receive final LGTM.
